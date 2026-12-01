@@ -3,20 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تشيكن فاير</title>
+<title>تشيكن فاير | فرايد تشيكن</title>
 <style>
-body { font-family: Arial, sans-serif; background: #fff3e0; margin: 0; padding: 20px; text-align: center; }
-h1 { color: #d84315; }
-.item { background: white; border-radius: 10px; padding: 15px; margin: 12px auto; max-width: 400px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
-.price { color: #2e7d32; font-weight: bold; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: #fffaf5; color: #2b2b2b; line-height: 1.7; }
+header { background: #1b1b1b; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 20px; font-weight: 700; color: #ffb300; }
+nav a { color: #fff; text-decoration: none; margin-inline-start: 16px; font-size: 14px; opacity: .9; }
+nav a:hover { color: #ffb300; }
+.hero { background: linear-gradient(135deg, #d84315, #ff7043); color: #fff; text-align: center; padding: 70px 20px; }
+.hero h1 { font-size: 34px; margin-bottom: 12px; }
+.hero p { font-size: 16px; opacity: .95; margin-bottom: 24px; }
+.btn { display: inline-block; background: #ffb300; color: #1b1b1b; padding: 12px 28px; border-radius: 30px; text-decoration: none; font-weight: 700; }
+.btn:hover { background: #ffca28; }
+section { padding: 50px 20px; max-width: 1000px; margin: 0 auto; }
+h2 { text-align: center; font-size: 26px; margin-bottom: 8px; color: #d84315; }
+.sub { text-align: center; color: #777; margin-bottom: 32px; font-size: 14px; }
+.menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.card { background: #fff; border-radius: 14px; padding: 20px; box-shadow: 0 4px 14px rgba(0,0,0,.07); transition: .2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,.12); }
+.card h3 { font-size: 18px; margin-bottom: 6px; }
+.card p { color: #666; font-size: 14px; margin-bottom: 12px; }
+.price { color: #2e7d32; font-weight: 700; font-size: 18px; }
+.info { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; text-align: center; }
+footer { background: #1b1b1b; color: #bbb; text-align: center; padding: 22px; font-size: 13px; }
+@media (max-width: 600px) { .hero h1 { font-size: 26px; } nav a { margin-inline-start: 10px; font-size: 12px; } }
 </style>
 </head>
 <body>
-<h1>تشيكن فاير 🔥</h1>
-<p>أحلى فرايد تشيكن وبطاطس</p>
-<div class="item"><h3>فرايد تشيكن (4 قطع)</h3><p class="price">90 جنيه</p></div>
-<div class="item"><h3>فرايد تشيكن (8 قطع)</h3><p class="price">170 جنيه</p></div>
-<div class="item"><h3>بطاطس مقلية</h3><p class="price">25 جنيه</p></div>
-<div class="item"><h3>وجبة فرايد تشيكن + بطاطس</h3><p class="price">110 جنيه</p></div>
+<header>
+<div class="logo">تشيكن فاير 🔥</div>
+<nav><a href="#menu">المنيو</a><a href="#info">المكان</a></nav>
+</header>
+<div class="hero">
+<h1>فرايد تشيكن طازة كل يوم</h1>
+<p>مقرمش من بره، طري من جوه. اطلب دلوقتي ويوصلك سخن.</p>
+<a class="btn" href="#menu">شوف المنيو</a>
+</div>
+<section id="menu">
+<h2>المنيو</h2>
+<p class="sub">كل الأصناف بتتحضر بعد الطلب</p>
+<div class="menu">
+<div class="card"><h3>فرايد تشيكن 4 قطع</h3><p>مع بطاطس وصوص خاص</p><div class="price">90 جنيه</div></div>
+<div class="card"><h3>فرايد تشيكن 8 قطع</h3><p>تكفي شخصين</p><div class="price">170 جنيه</div></div>
+<div class="card"><h3>وجبة كاملة</h3><p>3 قطع + بطاطس + مشروب</p><div class="price">110 جنيه</div></div>
+<div class="card"><h3>بطاطس مقلية</h3><p>مقرمشة ومتبلة</p><div class="price">25 جنيه</div></div>
+</div>
+</section>
+<section id="info">
+<h2>المكان والمواعيد</h2>
+<p class="sub">تعالى كل عندنا أو اطلب توصيل</p>
+<div class="info">
+<div class="card"><h3>المواعيد</h3><p>كل يوم من 12 الظهر لـ 2 بالليل</p></div>
+<div class="card"><h3>العنوان</h3><p>شارع الجمهورية، الغردقة</p></div>
+<div class="card"><h3>التوصيل</h3><p>أقل أوردر 50 جنيه</p></div>
+</div>
+</section>
+<footer>© 2026 تشيكن فاير — صفحة تجريبية من تصميم محمد</footer>
 </body>
 </html>
