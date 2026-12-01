@@ -1,17 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد هشام | مطور ويب</title>
 <style>
-body { background-color: #0f172a; color: white; text-align: center; font-family: Arial; }
-h1 { color: #38bdf8; font-size: 40px; }
-p { font-size: 20px; }
-a { background: #38bdf8; color: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: #0b1020; color: #e8ecf5; line-height: 1.8; }
+.wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+header { padding: 22px 0; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: 700; font-size: 18px; color: #7c9cff; }
+nav a { color: #c9d3e8; text-decoration: none; margin-inline-start: 16px; font-size: 14px; }
+nav a:hover { color: #7c9cff; }
+.hero { padding: 70px 0 60px; }
+.hero h1 { font-size: 38px; line-height: 1.35; margin-bottom: 14px; }
+.hero h1 span { color: #7c9cff; }
+.hero p { color: #a9b6d0; max-width: 540px; margin-bottom: 26px; }
+.btn { display: inline-block; background: #7c9cff; color: #0b1020; padding: 13px 30px; border-radius: 30px; text-decoration: none; font-weight: 700; }
+.btn:hover { background: #9db4ff; }
+section { padding: 45px 0; border-top: 1px solid #1e2740; }
+h2 { font-size: 24px; margin-bottom: 18px; color: #7c9cff; }
+.skills { display: flex; flex-wrap: wrap; gap: 10px; }
+.skills span { background: #161e35; border: 1px solid #24304f; padding: 8px 16px; border-radius: 20px; font-size: 14px; color: #c9d3e8; }
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: #141b2f; border: 1px solid #202a44; border-radius: 14px; padding: 20px; transition: .2s; }
+.card:hover { border-color: #7c9cff; transform: translateY(-3px); }
+.card h3 { font-size: 17px; margin-bottom: 8px; }
+.card p { color: #9aa8c4; font-size: 14px; margin-bottom: 14px; }
+.card a { color: #7c9cff; font-size: 14px; text-decoration: none; }
+footer { padding: 26px 0; text-align: center; color: #6c7a99; font-size: 13px; }
+@media (max-width: 600px) { .hero h1 { font-size: 28px; } nav a { margin-inline-start: 10px; font-size: 12px; } }
 </style>
 </head>
 <body>
-<h1>Mohamed Hesham</h1>
-<p>Web Developer</p>
-<p>I build simple, clean websites with HTML and CSS.</p>
-<a href="#">Contact me</a>
+<div class="wrap">
+<header>
+<div class="logo">محمد هشام</div>
+<nav><a href="#about">عني</a><a href="#skills">مهاراتي</a><a href="#work">أعمالي</a></nav>
+</header>
+<div class="hero">
+<h1>أنا <span>محمد هشام</span>،<br>بابني صفحات ويب بسيطة وسريعة.</h1>
+<p>طالب في كلية الحاسبات والمعلومات بجامعة السويس، وبطور صفحات ويب باستخدام HTML وCSS، وبكمل تعلم JavaScript.</p>
+<a class="btn" href="#work">شوف أعمالي</a>
+</div>
+<section id="about">
+<h2>عني</h2>
+<p>بدأت أتعلم تطوير الويب من الصفر، وبنيب صفحات كاملة من التصميم للكود. بحب الشغل النضيف اللي بيشتغل على الموبايل والكمبيوتر، وبسلّم في الوقت.</p>
+</section>
+<section id="skills">
+<h2>مهاراتي</h2>
+<div class="skills">
+<span>HTML5</span><span>CSS3</span><span>Responsive Design</span><span>Flexbox</span><span>CSS Grid</span><span>GitHub</span>
+</div>
+</section>
+<section id="work">
+<h2>أعمالي</h2>
+<div class="projects">
+<div class="card"><h3>صفحة مطعم</h3><p>صفحة هبوط لمطعم فرايد تشيكن فيها منيو ومواعيد، متجاوبة مع الموبايل.</p><a href="menu.html">شوف الصفحة ←</a></div>
+<div class="card"><h3>صفحة موبايلات</h3><p>صفحة عرض منتجات لمحل موبايلات بكروت وأسعار وأزرار طلب.</p><a href="phones.html">شوف الصفحة ←</a></div>
+</div>
+</section>
+<footer>© 2026 محمد هشام</footer>
+</div>
 </body>
 </html>
