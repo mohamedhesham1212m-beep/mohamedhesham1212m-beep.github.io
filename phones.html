@@ -3,20 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>موبايل زون</title>
+<title>موبايل زون | أحدث الموبايلات</title>
 <style>
-body { font-family: Arial, sans-serif; background: #eef2f7; margin: 0; padding: 20px; text-align: center; }
-h1 { color: #1a237e; }
-.phone { background: white; border-radius: 12px; padding: 18px; margin: 14px auto; max-width: 400px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
-.price { color: #c62828; font-weight: bold; font-size: 20px; }
-.btn { display: inline-block; background: #1a237e; color: white; padding: 10px 24px; border-radius: 8px; text-decoration: none; margin-top: 8px; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: #f4f6fa; color: #222; line-height: 1.7; }
+header { background: #0f1b3d; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 20px; font-weight: 700; color: #4fc3f7; }
+nav a { color: #fff; text-decoration: none; margin-inline-start: 16px; font-size: 14px; opacity: .9; }
+nav a:hover { color: #4fc3f7; }
+.hero { background: linear-gradient(135deg, #0f1b3d, #1a3a7a); color: #fff; text-align: center; padding: 60px 20px; }
+.hero h1 { font-size: 32px; margin-bottom: 12px; }
+.hero p { opacity: .9; margin-bottom: 22px; }
+.btn { display: inline-block; background: #4fc3f7; color: #0f1b3d; padding: 12px 28px; border-radius: 30px; text-decoration: none; font-weight: 700; }
+.btn:hover { background: #81d4fa; }
+section { padding: 45px 20px; max-width: 1050px; margin: 0 auto; }
+h2 { text-align: center; font-size: 25px; color: #0f1b3d; margin-bottom: 6px; }
+.sub { text-align: center; color: #777; font-size: 14px; margin-bottom: 30px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(15,27,61,.08); transition: .2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(15,27,61,.15); }
+.thumb { height: 170px; display: flex; align-items: center; justify-content: center; font-size: 54px; background: linear-gradient(135deg, #e3f2fd, #bbdefb); }
+.card-body { padding: 18px; }
+.card h3 { font-size: 17px; margin-bottom: 6px; }
+.card p { color: #666; font-size: 13px; margin-bottom: 12px; }
+.price { color: #c62828; font-weight: 700; font-size: 19px; margin-bottom: 14px; }
+.buy { display: block; text-align: center; background: #0f1b3d; color: #fff; padding: 11px; border-radius: 10px; text-decoration: none; font-size: 14px; font-weight: 600; }
+.buy:hover { background: #1a3a7a; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; text-align: center; }
+.feature { background: #fff; border-radius: 14px; padding: 22px 16px; box-shadow: 0 3px 12px rgba(15,27,61,.07); }
+.feature span { font-size: 26px; display: block; margin-bottom: 8px; }
+footer { background: #0f1b3d; color: #9fb0cc; text-align: center; padding: 22px; font-size: 13px; }
+@media (max-width: 600px) { .hero h1 { font-size: 25px; } nav a { margin-inline-start: 10px; font-size: 12px; } }
 </style>
 </head>
 <body>
-<h1>موبايل زون 📱</h1>
-<p>أحدث الموبايلات بأفضل الأسعار (عرض تجريبي)</p>
-<div class="phone"><h3>موبايل A - 128 جيجا</h3><p>شاشة كبيرة وبطارية تدوم يوم كامل</p><p class="price">8,000 جنيه</p><a class="btn" href="#">اطلب الآن</a></div>
-<div class="phone"><h3>موبايل B - 256 جيجا</h3><p>كاميرا ممتازة وأداء سريع</p><p class="price">12,000 جنيه</p><a class="btn" href="#">اطلب الآن</a></div>
-<div class="phone"><h3>موبايل C - 64 جيجا</h3><p>اقتصادي ومناسب للاستخدام اليومي</p><p class="price">5,000 جنيه</p><a class="btn" href="#">اطلب الآن</a></div>
+<header>
+<div class="logo">موبايل زون</div>
+<nav><a href="#products">الموبايلات</a><a href="#why">ليه إحنا</a></nav>
+</header>
+<div class="hero">
+<h1>أحدث الموبايلات بأفضل سعر</h1>
+<p>ضمان سنة، وتوصيل لحد باب البيت.</p>
+<a class="btn" href="#products">شوف الموبايلات</a>
+</div>
+<section id="products">
+<h2>الموبايلات المتاحة</h2>
+<p class="sub">أسعار وعروض تجريبية للعرض فقط</p>
+<div class="grid">
+<div class="card"><div class="thumb">📱</div><div class="card-body"><h3>موبايل A — 128 جيجا</h3><p>شاشة 6.5 بوصة، بطارية تدوم يوم كامل</p><div class="price">8,000 جنيه</div><a class="buy" href="#">اطلب الآن</a></div></div>
+<div class="card"><div class="thumb">📱</div><div class="card-body"><h3>موبايل B — 256 جيجا</h3><p>كاميرا 108 ميجا وأداء سريع</p><div class="price">12,000 جنيه</div><a class="buy" href="#">اطلب الآن</a></div></div>
+<div class="card"><div class="thumb">📱</div><div class="card-body"><h3>موبايل C — 64 جيجا</h3><p>اقتصادي ومناسب للاستخدام اليومي</p><div class="price">5,000 جنيه</div><a class="buy" href="#">اطلب الآن</a></div></div>
+</div>
+</section>
+<section id="why">
+<h2>ليه تشتري مننا</h2>
+<p class="sub">خدمة بسيطة وواضحة</p>
+<div class="features">
+<div class="feature"><span>🚚</span><h3>توصيل سريع</h3><p>خلال 48 ساعة</p></div>
+<div class="feature"><span>🛡️</span><h3>ضمان سنة</h3><p>على كل الأجهزة</p></div>
+<div class="feature"><span>💬</span><h3>دعم فوري</h3><p>رد على أي استفسار</p></div>
+</div>
+</section>
+<footer>© 2026 موبايل زون — صفحة تجريبية من تصميم محمد</footer>
 </body>
 </html>
